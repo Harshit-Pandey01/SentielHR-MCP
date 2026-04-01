@@ -1,4 +1,4 @@
-# SentielHR-MCP (Agentic AI HR System) 🤖🏢
+# SentielHR-MCP (Agentic AI HR System) 
 
 **SentielHR-MCP** is an advanced, production-grade Model Context Protocol (MCP) server that transforms traditional leave management into an intelligent, agentic experience. Built with **Google Gemini 2.0 Flash**, it provides "Reasoning-as-a-Service" to help HR departments identify burnout, manage team capacity, and make data-driven decisions.
 
@@ -24,7 +24,7 @@ Traditional HR systems are passive databases. **SentielHR** is a thinking agent.
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Prerequisites
 * Python 3.10+
